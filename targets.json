@@ -1,0 +1,330 @@
+[
+  {
+    "name": "loadCityTender",
+    "url": "https://www.easymoo.com/ssc-race1/execute/loadCityTender",
+    "method": "POST",
+    "body_template": {
+      "publishId": 313,
+      "startMonthDate": "{month}-01",
+      "endMonthDate": "{month}-01",
+      "skuId": ""
+    },
+    "iterate": {
+      "month": [
+        "2026-01", "2026-02", "2026-03",
+        "2026-04", "2026-05", "2026-06",
+        "2026-07", "2026-08", "2026-09",
+        "2026-10", "2026-11", "2026-12"
+      ]
+    }
+  },
+  {
+    "name": "loadTenderQtyMonthly",
+    "url": "https://www.easymoo.com/ssc-race1/execute/loadTenderQtyMonthly",
+    "method": "POST",
+    "body_template": {
+      "publishId": 313,
+      "startMonthDate": "{month}-01",
+      "endMonthDate": "{month}-01",
+      "skuId": ""
+    },
+    "iterate": {
+      "month": [
+        "2026-01", "2026-02", "2026-03",
+        "2026-04", "2026-05", "2026-06",
+        "2026-07", "2026-08", "2026-09",
+        "2026-10", "2026-11", "2026-12"
+      ]
+    }
+  },
+  {
+    "name": "loadPublishCity",
+    "url": "https://www.easymoo.com/ssc-race1/ppPublish/loadPublishCity",
+    "method": "POST",
+    "body_template": {
+      "publishId": 313,
+      "fTypeCode": "{fType}",
+      "wTypeCode": "NON_STRING"
+    },
+    "iterate": {
+      "fType": ["S", "C", "P"]
+    }
+  },
+  {
+    "name": "loadPublishCustomer",
+    "url": "https://www.easymoo.com/ssc-race1/ppPublish/loadPublishCustomer",
+    "method": "POST",
+    "body_template": {
+      "publishId": 313,
+      "runId": 313
+    }
+  },
+  {
+    "name": "loadPublishSupplier",
+    "url": "https://www.easymoo.com/ssc-race1/ppPublish/loadPublishSupplier",
+    "method": "POST",
+    "body_template": {
+      "publishId": 313,
+      "runId": 313,
+      "skuId": "929003"
+    }
+  },
+  {
+    "name": "loadSkuPriceFloat",
+    "url": "https://www.easymoo.com/ssc-race1/ppPublish/loadSkuPriceFloat",
+    "method": "POST",
+    "body_raw": 313
+  },
+  {
+    "name": "loadProjectCarrier",
+    "url": "https://www.easymoo.com/ssc-race1/ppPublish/loadProjectCarrier",
+    "method": "POST",
+    "body_raw": 9290
+  },
+  {
+    "name": "loadBom",
+    "url": "https://www.easymoo.com/ssc-race1/pjSku/loadBom",
+    "method": "POST",
+    "body_raw": 9290
+  },
+  {
+    "name": "loadTender",
+    "url": "https://www.easymoo.com/ssc-race1/execute/loadTender",
+    "method": "POST",
+    "body_template": {
+      "projectId": 9290,
+      "publishId": 313,
+      "runId": 313
+    }
+  },
+  {
+    "name": "loadTenderBid",
+    "url": "https://www.easymoo.com/ssc-race1/execute/loadTenderBid",
+    "method": "POST",
+    "body_template": {
+      "publishId": 313,
+      "runId": 313,
+      "bidStatus": "A"
+    }
+  },
+  {
+    "name": "loadTenderOrder",
+    "url": "https://www.easymoo.com/ssc-race1/execute/loadTenderOrder",
+    "method": "POST",
+    "body_template": {
+      "publishId": 313,
+      "runId": 313
+    }
+  },
+  {
+    "name": "loadTenderBoard",
+    "url": "https://www.easymoo.com/ssc-race1/execute/loadTenderBoard",
+    "method": "POST",
+    "body_template": {
+      "publishId": 313,
+      "runId": 313,
+      "tenderMonth": 1
+    }
+  },
+  {
+    "name": "loadTenderAnalysis",
+    "url": "https://www.easymoo.com/ssc-race1/execute/loadTenderAnalysis",
+    "method": "POST",
+    "body_raw": 313
+  },
+  {
+    "name": "loadPurchaseStatistic",
+    "url": "https://www.easymoo.com/ssc-race1/execute/loadPurchaseStatistic",
+    "method": "POST",
+    "body_raw": 313
+  },
+  {
+    "name": "loadSupplierClauses",
+    "url": "https://www.easymoo.com/ssc-race1/execute/loadSupplierClauses",
+    "method": "POST",
+    "body_template": {
+      "pjSupplierId": "{pjSupplierId}",
+      "publishId": 313
+    },
+    "depends_on": {
+      "name": "loadPublishSupplier",
+      "extract": "pjSupplierId"
+    }
+  },
+  {
+    "name": "loadProNodeTypes",
+    "url": "https://www.easymoo.com/ssc-race1/execute/loadProNodeTypes",
+    "method": "POST",
+    "body_raw": 9290
+  },
+  {
+    "name": "loadAllFactories",
+    "url": "https://www.easymoo.com/ssc-race1/execute/loadAllFactories",
+    "method": "POST",
+    "body_raw": 313
+  },
+  {
+    "name": "loadCompletedFactories",
+    "url": "https://www.easymoo.com/ssc-race1/execute/loadCompletedFactories",
+    "method": "POST",
+    "body_raw": 313
+  },
+  {
+    "name": "loadFactoryProductDetail",
+    "url": "https://www.easymoo.com/ssc-race1/execute/loadFactoryProductDetail",
+    "method": "POST",
+    "body_raw": 313
+  },
+  {
+    "name": "loadProjectMapRegionSimple",
+    "url": "https://www.easymoo.com/ssc-race1/pjProject/loadProjectMapRegionSimple",
+    "method": "POST",
+    "body_raw": 9290
+  },
+  {
+    "name": "loadProjectCarrierCache",
+    "url": "https://www.easymoo.com/ssc-race1/pjCarrier/loadProjectCarrierCache",
+    "method": "POST",
+    "body_raw": 9290
+  },
+  {
+    "name": "loadDashboard",
+    "url": "https://www.easymoo.com/ssc-race1/execute/loadDashboard",
+    "method": "POST",
+    "body_template": {
+      "runId": "313",
+      "publishId": "313",
+      "sourceTypes": ["TD"]
+    }
+  },
+  {
+    "name": "loadSummarize",
+    "url": "https://www.easymoo.com/ssc-race1/execute/loadSummarize",
+    "method": "POST",
+    "body_template": {
+      "publishId": 313
+    }
+  },
+  {
+    "name": "loadFinanceDailyDetail",
+    "url": "https://www.easymoo.com/ssc-race1/execute/loadFinanceDailyDetail",
+    "method": "POST",
+    "body_raw": 313
+  },
+  {
+    "name": "loadReportProfitAndInvest",
+    "url": "https://www.easymoo.com/ssc-race1/execute/loadReportProfitAndInvest",
+    "method": "POST",
+    "body_template": {
+      "runId": 313,
+      "reportVdate": "2026-01-05"
+    }
+  },
+  {
+    "name": "loadReportAssetData",
+    "url": "https://www.easymoo.com/ssc-race1/execute/loadReportAssetData",
+    "method": "POST",
+    "body_template": {
+      "runId": 313,
+      "reportVdate": "2026-01-05"
+    }
+  },
+  {
+    "name": "loadDailyCash",
+    "url": "https://www.easymoo.com/ssc-race1/execute/loadDailyCash",
+    "method": "POST",
+    "body_template": {
+      "runId": 313,
+      "reportVdate": "2026-01-05"
+    }
+  },
+  {
+    "name": "loadCreditScoreDetail",
+    "url": "https://www.easymoo.com/ssc-race1/execute/loadCreditScoreDetail",
+    "method": "POST",
+    "body_template": {
+      "runId": 313,
+      "reportVdate": "2026-01-05"
+    }
+  },
+  {
+    "name": "loadPaymentCenter",
+    "url": "https://www.easymoo.com/ssc-race1/execute/loadPaymentCenter",
+    "method": "POST",
+    "body_template": {
+      "pageSize": 10,
+      "conditions": {
+        "publishId": 313,
+        "runId": 313,
+        "requestStatus": "N",
+        "payableVdate": "15",
+        "feeCode": ""
+      },
+      "conditionItems": {},
+      "orders": [],
+      "pageIndex": 0
+    }
+  },
+  {
+    "name": "loadAccountsReceivable",
+    "url": "https://www.easymoo.com/ssc-race1/execute/loadAccountsReceivable",
+    "method": "POST",
+    "body_template": {
+      "publishId": 313,
+      "runId": 313,
+      "paymentStatus": "N"
+    }
+  },
+  {
+    "name": "loadLogisticOrders",
+    "url": "https://www.easymoo.com/ssc-race1/execute/loadLogisticOrders",
+    "method": "POST",
+    "body_raw": 313
+  },
+  {
+    "name": "loadLogisticPlanningOrders",
+    "url": "https://www.easymoo.com/ssc-race1/execute/loadLogisticPlanningOrders",
+    "method": "POST",
+    "body_raw": 313
+  },
+  {
+    "name": "loadWarehouseAndCarryPlans",
+    "url": "https://www.easymoo.com/ssc-race1/execute/loadWarehouseAndCarryPlans",
+    "method": "POST",
+    "body_raw": 313
+  },
+  {
+    "name": "loadOrderAnalysis",
+    "url": "https://www.easymoo.com/ssc-race1/execute/loadOrderAnalysis",
+    "method": "POST",
+    "body_raw": 313
+  },
+  {
+    "name": "loadPeriodCityTenderAndTaskDetail",
+    "url": "https://www.easymoo.com/ssc-race1/execute/loadPeriodCityTenderAndTaskDetail",
+    "method": "POST",
+    "body_template": {
+      "runId": 313,
+      "publishId": 313,
+      "startMonthDate": "2026-1-1",
+      "endMonthDate": "2026-1-1"
+    }
+  },
+  {
+    "name": "loadRunLocationByType",
+    "url": "https://www.easymoo.com/ssc-race1/execute/loadRunLocationByType",
+    "method": "POST",
+    "body_template": {
+      "projectId": 9290,
+      "publishId": 313,
+      "runId": 313,
+      "markerType": "RUN.FA;AP;CY"
+    }
+  },
+  {
+    "name": "loadMapIndustrialByRunId",
+    "url": "https://www.easymoo.com/ssc-race1/execute/loadMapIndustrialByRunId",
+    "method": "POST",
+    "body_raw": 313
+  }
+]

@@ -1,0 +1,1994 @@
+{
+  "dashboard": {
+    "virtual_date": "2026-02-24",
+    "day_of_game": 29,
+    "team_name": "SSC-K队",
+    "run_status": "RN",
+    "cash": 7514000.0,
+    "net_assets": 7514000.0,
+    "roi": -6.08,
+    "market_share": 0.0,
+    "cd_score": 15,
+    "loan_times": 0,
+    "loan_amount": 0.0,
+    "product_plan_qty": 0.0,
+    "order_surplus": 0.0
+  },
+  "credit": {
+    "total": 43.45,
+    "level": "CCC",
+    "interest_rate": 50.0,
+    "cash_score": 43.03,
+    "ito_score": 0.0,
+    "market_score": 0.0,
+    "logistics_score": 60.0,
+    "bid_score": 60.0,
+    "extend_penalty": 100.0
+  },
+  "summary": {
+    "overdue_qty": 0.0,
+    "delivery_rate": 0,
+    "ito": 0.0
+  },
+  "tenders": {
+    "total": 18,
+    "available": 0,
+    "bidded": 0,
+    "won": 0,
+    "expired": 18,
+    "available_list": [],
+    "domestic_available": [],
+    "overseas_available": []
+  },
+  "factory_cities": [
+    {
+      "city_code": "9290689",
+      "city_name": "北江",
+      "province_name": null,
+      "country_code": "VN",
+      "country_name": "越南",
+      "is_domestic": false,
+      "human_cost": 0.6315,
+      "human_capability": 0.8345,
+      "land_price_wan": 48.0,
+      "factory_fee_wan": 228.0,
+      "total_invest_wan": 276.0,
+      "cost_efficiency_score": 47.88
+    },
+    {
+      "city_code": "9290691",
+      "city_name": "巴真",
+      "province_name": null,
+      "country_code": "TH",
+      "country_name": "泰国",
+      "is_domestic": false,
+      "human_cost": 0.6875,
+      "human_capability": 0.8344,
+      "land_price_wan": 37.0,
+      "factory_fee_wan": 217.0,
+      "total_invest_wan": 254.0,
+      "cost_efficiency_score": 47.78
+    },
+    {
+      "city_code": "6401",
+      "city_name": "银川",
+      "province_name": null,
+      "country_code": "CN",
+      "country_name": "中国",
+      "is_domestic": true,
+      "human_cost": 0.7536,
+      "human_capability": 0.8756,
+      "land_price_wan": 59.0,
+      "factory_fee_wan": 239.0,
+      "total_invest_wan": 298.0,
+      "cost_efficiency_score": 38.99
+    },
+    {
+      "city_code": "9290694",
+      "city_name": "居林",
+      "province_name": null,
+      "country_code": "MY",
+      "country_name": "马来西亚",
+      "is_domestic": false,
+      "human_cost": 0.8125,
+      "human_capability": 0.8406,
+      "land_price_wan": 59.0,
+      "factory_fee_wan": 239.0,
+      "total_invest_wan": 298.0,
+      "cost_efficiency_score": 34.72
+    },
+    {
+      "city_code": "361100",
+      "city_name": "上饶",
+      "province_name": null,
+      "country_code": "CN",
+      "country_name": "中国",
+      "is_domestic": true,
+      "human_cost": 0.8235,
+      "human_capability": 0.8852,
+      "land_price_wan": 68.0,
+      "factory_fee_wan": 248.0,
+      "total_invest_wan": 316.0,
+      "cost_efficiency_score": 34.02
+    },
+    {
+      "city_code": "4501",
+      "city_name": "南宁",
+      "province_name": null,
+      "country_code": "CN",
+      "country_name": "中国",
+      "is_domestic": true,
+      "human_cost": 0.75,
+      "human_capability": 0.875,
+      "land_price_wan": 84.0,
+      "factory_fee_wan": 264.0,
+      "total_invest_wan": 348.0,
+      "cost_efficiency_score": 33.52
+    },
+    {
+      "city_code": "150600",
+      "city_name": "鄂尔多斯",
+      "province_name": null,
+      "country_code": "CN",
+      "country_name": "中国",
+      "is_domestic": true,
+      "human_cost": 0.9375,
+      "human_capability": 0.8938,
+      "land_price_wan": 55.0,
+      "factory_fee_wan": 235.0,
+      "total_invest_wan": 290.0,
+      "cost_efficiency_score": 32.88
+    },
+    {
+      "city_code": "130600",
+      "city_name": "保定",
+      "province_name": null,
+      "country_code": "CN",
+      "country_name": "中国",
+      "is_domestic": true,
+      "human_cost": 0.8625,
+      "human_capability": 0.8813,
+      "land_price_wan": 66.0,
+      "factory_fee_wan": 246.0,
+      "total_invest_wan": 312.0,
+      "cost_efficiency_score": 32.75
+    },
+    {
+      "city_code": "6501",
+      "city_name": "乌鲁木齐",
+      "province_name": null,
+      "country_code": "CN",
+      "country_name": "中国",
+      "is_domestic": true,
+      "human_cost": 0.875,
+      "human_capability": 0.8875,
+      "land_price_wan": 66.0,
+      "factory_fee_wan": 246.0,
+      "total_invest_wan": 312.0,
+      "cost_efficiency_score": 32.51
+    },
+    {
+      "city_code": "511500",
+      "city_name": "宜宾",
+      "province_name": null,
+      "country_code": "CN",
+      "country_name": "中国",
+      "is_domestic": true,
+      "human_cost": 0.839,
+      "human_capability": 0.8921,
+      "land_price_wan": 75.0,
+      "factory_fee_wan": 255.0,
+      "total_invest_wan": 330.0,
+      "cost_efficiency_score": 32.22
+    },
+    {
+      "city_code": "341100",
+      "city_name": "滁州",
+      "province_name": null,
+      "country_code": "CN",
+      "country_name": "中国",
+      "is_domestic": true,
+      "human_cost": 0.8755,
+      "human_capability": 0.8995,
+      "land_price_wan": 83.0,
+      "factory_fee_wan": 263.0,
+      "total_invest_wan": 346.0,
+      "cost_efficiency_score": 29.69
+    },
+    {
+      "city_code": "320900",
+      "city_name": "盐城",
+      "province_name": null,
+      "country_code": "CN",
+      "country_name": "中国",
+      "is_domestic": true,
+      "human_cost": 0.9116,
+      "human_capability": 0.9012,
+      "land_price_wan": 87.0,
+      "factory_fee_wan": 267.0,
+      "total_invest_wan": 354.0,
+      "cost_efficiency_score": 27.93
+    },
+    {
+      "city_code": "4101",
+      "city_name": "郑州",
+      "province_name": null,
+      "country_code": "CN",
+      "country_name": "中国",
+      "is_domestic": true,
+      "human_cost": 0.8736,
+      "human_capability": 0.8875,
+      "land_price_wan": 92.0,
+      "factory_fee_wan": 272.0,
+      "total_invest_wan": 364.0,
+      "cost_efficiency_score": 27.91
+    },
+    {
+      "city_code": "6101",
+      "city_name": "西安",
+      "province_name": null,
+      "country_code": "CN",
+      "country_name": "中国",
+      "is_domestic": true,
+      "human_cost": 0.9375,
+      "human_capability": 0.8938,
+      "land_price_wan": 93.0,
+      "factory_fee_wan": 273.0,
+      "total_invest_wan": 366.0,
+      "cost_efficiency_score": 26.05
+    },
+    {
+      "city_code": "314000",
+      "city_name": "嘉兴",
+      "province_name": null,
+      "country_code": "CN",
+      "country_name": "中国",
+      "is_domestic": true,
+      "human_cost": 1.0225,
+      "human_capability": 0.8963,
+      "land_price_wan": 92.0,
+      "factory_fee_wan": 272.0,
+      "total_invest_wan": 364.0,
+      "cost_efficiency_score": 24.08
+    },
+    {
+      "city_code": "440600",
+      "city_name": "佛山",
+      "province_name": null,
+      "country_code": "CN",
+      "country_name": "中国",
+      "is_domestic": true,
+      "human_cost": 1.0625,
+      "human_capability": 0.9063,
+      "land_price_wan": 89.0,
+      "factory_fee_wan": 269.0,
+      "total_invest_wan": 358.0,
+      "cost_efficiency_score": 23.83
+    },
+    {
+      "city_code": "4201",
+      "city_name": "武汉",
+      "province_name": null,
+      "country_code": "CN",
+      "country_name": "中国",
+      "is_domestic": true,
+      "human_cost": 1.0765,
+      "human_capability": 0.9035,
+      "land_price_wan": 95.0,
+      "factory_fee_wan": 275.0,
+      "total_invest_wan": 370.0,
+      "cost_efficiency_score": 22.68
+    },
+    {
+      "city_code": "9290703",
+      "city_name": "格德勒",
+      "province_name": null,
+      "country_code": "HU",
+      "country_name": "匈牙利",
+      "is_domestic": false,
+      "human_cost": 1.375,
+      "human_capability": 0.8833,
+      "land_price_wan": 59.0,
+      "factory_fee_wan": 239.0,
+      "total_invest_wan": 298.0,
+      "cost_efficiency_score": 21.56
+    },
+    {
+      "city_code": "9290702",
+      "city_name": "弗罗茨瓦夫",
+      "province_name": null,
+      "country_code": "PL",
+      "country_name": "波兰",
+      "is_domestic": false,
+      "human_cost": 1.5236,
+      "human_capability": 0.8764,
+      "land_price_wan": 81.0,
+      "factory_fee_wan": 261.0,
+      "total_invest_wan": 342.0,
+      "cost_efficiency_score": 16.82
+    },
+    {
+      "city_code": "9290700",
+      "city_name": "阿普里利亚",
+      "province_name": null,
+      "country_code": "IT",
+      "country_name": "意大利",
+      "is_domestic": false,
+      "human_cost": 2.125,
+      "human_capability": 0.8735,
+      "land_price_wan": 74.0,
+      "factory_fee_wan": 254.0,
+      "total_invest_wan": 328.0,
+      "cost_efficiency_score": 12.53
+    },
+    {
+      "city_code": "9290645",
+      "city_name": "维罗纳",
+      "province_name": null,
+      "country_code": "IT",
+      "country_name": "意大利",
+      "is_domestic": false,
+      "human_cost": 2.5652,
+      "human_capability": 0.8606,
+      "land_price_wan": 96.0,
+      "factory_fee_wan": 276.0,
+      "total_invest_wan": 372.0,
+      "cost_efficiency_score": 9.02
+    },
+    {
+      "city_code": "9290697",
+      "city_name": "阿恩施塔特",
+      "province_name": null,
+      "country_code": "DE",
+      "country_name": "德国",
+      "is_domestic": false,
+      "human_cost": 3.7523,
+      "human_capability": 0.8909,
+      "land_price_wan": 44.0,
+      "factory_fee_wan": 224.0,
+      "total_invest_wan": 268.0,
+      "cost_efficiency_score": 8.86
+    },
+    {
+      "city_code": "9290698",
+      "city_name": "贝格海姆",
+      "province_name": null,
+      "country_code": "FR",
+      "country_name": "法国",
+      "is_domestic": false,
+      "human_cost": 3.375,
+      "human_capability": 0.8818,
+      "land_price_wan": 96.0,
+      "factory_fee_wan": 276.0,
+      "total_invest_wan": 372.0,
+      "cost_efficiency_score": 7.02
+    },
+    {
+      "city_code": "9290392",
+      "city_name": "图卢兹",
+      "province_name": null,
+      "country_code": "FR",
+      "country_name": "法国",
+      "is_domestic": false,
+      "human_cost": 3.5658,
+      "human_capability": 0.8848,
+      "land_price_wan": 99.0,
+      "factory_fee_wan": 279.0,
+      "total_invest_wan": 378.0,
+      "cost_efficiency_score": 6.56
+    },
+    {
+      "city_code": "9290704",
+      "city_name": "菲拉赫",
+      "province_name": null,
+      "country_code": "AT",
+      "country_name": "奥地利",
+      "is_domestic": false,
+      "human_cost": 4.3457,
+      "human_capability": 0.897,
+      "land_price_wan": 70.0,
+      "factory_fee_wan": 250.0,
+      "total_invest_wan": 320.0,
+      "cost_efficiency_score": 6.45
+    }
+  ],
+  "domestic_cities": [
+    {
+      "city_code": "6401",
+      "city_name": "银川",
+      "province_name": null,
+      "country_code": "CN",
+      "country_name": "中国",
+      "is_domestic": true,
+      "human_cost": 0.7536,
+      "human_capability": 0.8756,
+      "land_price_wan": 59.0,
+      "factory_fee_wan": 239.0,
+      "total_invest_wan": 298.0,
+      "cost_efficiency_score": 38.99
+    },
+    {
+      "city_code": "361100",
+      "city_name": "上饶",
+      "province_name": null,
+      "country_code": "CN",
+      "country_name": "中国",
+      "is_domestic": true,
+      "human_cost": 0.8235,
+      "human_capability": 0.8852,
+      "land_price_wan": 68.0,
+      "factory_fee_wan": 248.0,
+      "total_invest_wan": 316.0,
+      "cost_efficiency_score": 34.02
+    },
+    {
+      "city_code": "4501",
+      "city_name": "南宁",
+      "province_name": null,
+      "country_code": "CN",
+      "country_name": "中国",
+      "is_domestic": true,
+      "human_cost": 0.75,
+      "human_capability": 0.875,
+      "land_price_wan": 84.0,
+      "factory_fee_wan": 264.0,
+      "total_invest_wan": 348.0,
+      "cost_efficiency_score": 33.52
+    },
+    {
+      "city_code": "150600",
+      "city_name": "鄂尔多斯",
+      "province_name": null,
+      "country_code": "CN",
+      "country_name": "中国",
+      "is_domestic": true,
+      "human_cost": 0.9375,
+      "human_capability": 0.8938,
+      "land_price_wan": 55.0,
+      "factory_fee_wan": 235.0,
+      "total_invest_wan": 290.0,
+      "cost_efficiency_score": 32.88
+    },
+    {
+      "city_code": "130600",
+      "city_name": "保定",
+      "province_name": null,
+      "country_code": "CN",
+      "country_name": "中国",
+      "is_domestic": true,
+      "human_cost": 0.8625,
+      "human_capability": 0.8813,
+      "land_price_wan": 66.0,
+      "factory_fee_wan": 246.0,
+      "total_invest_wan": 312.0,
+      "cost_efficiency_score": 32.75
+    },
+    {
+      "city_code": "6501",
+      "city_name": "乌鲁木齐",
+      "province_name": null,
+      "country_code": "CN",
+      "country_name": "中国",
+      "is_domestic": true,
+      "human_cost": 0.875,
+      "human_capability": 0.8875,
+      "land_price_wan": 66.0,
+      "factory_fee_wan": 246.0,
+      "total_invest_wan": 312.0,
+      "cost_efficiency_score": 32.51
+    },
+    {
+      "city_code": "511500",
+      "city_name": "宜宾",
+      "province_name": null,
+      "country_code": "CN",
+      "country_name": "中国",
+      "is_domestic": true,
+      "human_cost": 0.839,
+      "human_capability": 0.8921,
+      "land_price_wan": 75.0,
+      "factory_fee_wan": 255.0,
+      "total_invest_wan": 330.0,
+      "cost_efficiency_score": 32.22
+    },
+    {
+      "city_code": "341100",
+      "city_name": "滁州",
+      "province_name": null,
+      "country_code": "CN",
+      "country_name": "中国",
+      "is_domestic": true,
+      "human_cost": 0.8755,
+      "human_capability": 0.8995,
+      "land_price_wan": 83.0,
+      "factory_fee_wan": 263.0,
+      "total_invest_wan": 346.0,
+      "cost_efficiency_score": 29.69
+    },
+    {
+      "city_code": "320900",
+      "city_name": "盐城",
+      "province_name": null,
+      "country_code": "CN",
+      "country_name": "中国",
+      "is_domestic": true,
+      "human_cost": 0.9116,
+      "human_capability": 0.9012,
+      "land_price_wan": 87.0,
+      "factory_fee_wan": 267.0,
+      "total_invest_wan": 354.0,
+      "cost_efficiency_score": 27.93
+    },
+    {
+      "city_code": "4101",
+      "city_name": "郑州",
+      "province_name": null,
+      "country_code": "CN",
+      "country_name": "中国",
+      "is_domestic": true,
+      "human_cost": 0.8736,
+      "human_capability": 0.8875,
+      "land_price_wan": 92.0,
+      "factory_fee_wan": 272.0,
+      "total_invest_wan": 364.0,
+      "cost_efficiency_score": 27.91
+    },
+    {
+      "city_code": "6101",
+      "city_name": "西安",
+      "province_name": null,
+      "country_code": "CN",
+      "country_name": "中国",
+      "is_domestic": true,
+      "human_cost": 0.9375,
+      "human_capability": 0.8938,
+      "land_price_wan": 93.0,
+      "factory_fee_wan": 273.0,
+      "total_invest_wan": 366.0,
+      "cost_efficiency_score": 26.05
+    },
+    {
+      "city_code": "314000",
+      "city_name": "嘉兴",
+      "province_name": null,
+      "country_code": "CN",
+      "country_name": "中国",
+      "is_domestic": true,
+      "human_cost": 1.0225,
+      "human_capability": 0.8963,
+      "land_price_wan": 92.0,
+      "factory_fee_wan": 272.0,
+      "total_invest_wan": 364.0,
+      "cost_efficiency_score": 24.08
+    },
+    {
+      "city_code": "440600",
+      "city_name": "佛山",
+      "province_name": null,
+      "country_code": "CN",
+      "country_name": "中国",
+      "is_domestic": true,
+      "human_cost": 1.0625,
+      "human_capability": 0.9063,
+      "land_price_wan": 89.0,
+      "factory_fee_wan": 269.0,
+      "total_invest_wan": 358.0,
+      "cost_efficiency_score": 23.83
+    },
+    {
+      "city_code": "4201",
+      "city_name": "武汉",
+      "province_name": null,
+      "country_code": "CN",
+      "country_name": "中国",
+      "is_domestic": true,
+      "human_cost": 1.0765,
+      "human_capability": 0.9035,
+      "land_price_wan": 95.0,
+      "factory_fee_wan": 275.0,
+      "total_invest_wan": 370.0,
+      "cost_efficiency_score": 22.68
+    }
+  ],
+  "overseas_cities": [
+    {
+      "city_code": "9290689",
+      "city_name": "北江",
+      "province_name": null,
+      "country_code": "VN",
+      "country_name": "越南",
+      "is_domestic": false,
+      "human_cost": 0.6315,
+      "human_capability": 0.8345,
+      "land_price_wan": 48.0,
+      "factory_fee_wan": 228.0,
+      "total_invest_wan": 276.0,
+      "cost_efficiency_score": 47.88
+    },
+    {
+      "city_code": "9290691",
+      "city_name": "巴真",
+      "province_name": null,
+      "country_code": "TH",
+      "country_name": "泰国",
+      "is_domestic": false,
+      "human_cost": 0.6875,
+      "human_capability": 0.8344,
+      "land_price_wan": 37.0,
+      "factory_fee_wan": 217.0,
+      "total_invest_wan": 254.0,
+      "cost_efficiency_score": 47.78
+    },
+    {
+      "city_code": "9290694",
+      "city_name": "居林",
+      "province_name": null,
+      "country_code": "MY",
+      "country_name": "马来西亚",
+      "is_domestic": false,
+      "human_cost": 0.8125,
+      "human_capability": 0.8406,
+      "land_price_wan": 59.0,
+      "factory_fee_wan": 239.0,
+      "total_invest_wan": 298.0,
+      "cost_efficiency_score": 34.72
+    },
+    {
+      "city_code": "9290703",
+      "city_name": "格德勒",
+      "province_name": null,
+      "country_code": "HU",
+      "country_name": "匈牙利",
+      "is_domestic": false,
+      "human_cost": 1.375,
+      "human_capability": 0.8833,
+      "land_price_wan": 59.0,
+      "factory_fee_wan": 239.0,
+      "total_invest_wan": 298.0,
+      "cost_efficiency_score": 21.56
+    },
+    {
+      "city_code": "9290702",
+      "city_name": "弗罗茨瓦夫",
+      "province_name": null,
+      "country_code": "PL",
+      "country_name": "波兰",
+      "is_domestic": false,
+      "human_cost": 1.5236,
+      "human_capability": 0.8764,
+      "land_price_wan": 81.0,
+      "factory_fee_wan": 261.0,
+      "total_invest_wan": 342.0,
+      "cost_efficiency_score": 16.82
+    },
+    {
+      "city_code": "9290700",
+      "city_name": "阿普里利亚",
+      "province_name": null,
+      "country_code": "IT",
+      "country_name": "意大利",
+      "is_domestic": false,
+      "human_cost": 2.125,
+      "human_capability": 0.8735,
+      "land_price_wan": 74.0,
+      "factory_fee_wan": 254.0,
+      "total_invest_wan": 328.0,
+      "cost_efficiency_score": 12.53
+    },
+    {
+      "city_code": "9290645",
+      "city_name": "维罗纳",
+      "province_name": null,
+      "country_code": "IT",
+      "country_name": "意大利",
+      "is_domestic": false,
+      "human_cost": 2.5652,
+      "human_capability": 0.8606,
+      "land_price_wan": 96.0,
+      "factory_fee_wan": 276.0,
+      "total_invest_wan": 372.0,
+      "cost_efficiency_score": 9.02
+    },
+    {
+      "city_code": "9290697",
+      "city_name": "阿恩施塔特",
+      "province_name": null,
+      "country_code": "DE",
+      "country_name": "德国",
+      "is_domestic": false,
+      "human_cost": 3.7523,
+      "human_capability": 0.8909,
+      "land_price_wan": 44.0,
+      "factory_fee_wan": 224.0,
+      "total_invest_wan": 268.0,
+      "cost_efficiency_score": 8.86
+    },
+    {
+      "city_code": "9290698",
+      "city_name": "贝格海姆",
+      "province_name": null,
+      "country_code": "FR",
+      "country_name": "法国",
+      "is_domestic": false,
+      "human_cost": 3.375,
+      "human_capability": 0.8818,
+      "land_price_wan": 96.0,
+      "factory_fee_wan": 276.0,
+      "total_invest_wan": 372.0,
+      "cost_efficiency_score": 7.02
+    },
+    {
+      "city_code": "9290392",
+      "city_name": "图卢兹",
+      "province_name": null,
+      "country_code": "FR",
+      "country_name": "法国",
+      "is_domestic": false,
+      "human_cost": 3.5658,
+      "human_capability": 0.8848,
+      "land_price_wan": 99.0,
+      "factory_fee_wan": 279.0,
+      "total_invest_wan": 378.0,
+      "cost_efficiency_score": 6.56
+    },
+    {
+      "city_code": "9290704",
+      "city_name": "菲拉赫",
+      "province_name": null,
+      "country_code": "AT",
+      "country_name": "奥地利",
+      "is_domestic": false,
+      "human_cost": 4.3457,
+      "human_capability": 0.897,
+      "land_price_wan": 70.0,
+      "factory_fee_wan": 250.0,
+      "total_invest_wan": 320.0,
+      "cost_efficiency_score": 6.45
+    }
+  ],
+  "factories": [],
+  "factory_count": 0,
+  "suppliers_by_sku": {
+    "YL1": [
+      {
+        "supplier_name": "开封电池片厂",
+        "city_name": "开封",
+        "province_name": null,
+        "country_code": "CN",
+        "unit_price": 971.0,
+        "capacity": 397.0,
+        "qualified_rate": 0.9452,
+        "credit_value": 0.8475,
+        "min_order_days": 1,
+        "max_order_days": 8,
+        "deposit_pct": 1.0
+      },
+      {
+        "supplier_name": "大理电池片厂",
+        "city_name": "大理",
+        "province_name": null,
+        "country_code": "CN",
+        "unit_price": 1003.0,
+        "capacity": 389.0,
+        "qualified_rate": 0.9604,
+        "credit_value": 0.8983,
+        "min_order_days": 2,
+        "max_order_days": 8,
+        "deposit_pct": 1.0
+      },
+      {
+        "supplier_name": "石嘴山电池片厂",
+        "city_name": "石嘴山",
+        "province_name": null,
+        "country_code": "CN",
+        "unit_price": 1030.0,
+        "capacity": 420.0,
+        "qualified_rate": 0.9732,
+        "credit_value": 0.9411,
+        "min_order_days": 2,
+        "max_order_days": 7,
+        "deposit_pct": 1.0
+      },
+      {
+        "supplier_name": "淮安电池片厂",
+        "city_name": "淮安",
+        "province_name": null,
+        "country_code": "CN",
+        "unit_price": 1035.0,
+        "capacity": 425.0,
+        "qualified_rate": 0.9755,
+        "credit_value": 0.949,
+        "min_order_days": 1,
+        "max_order_days": 7,
+        "deposit_pct": 1.0
+      },
+      {
+        "supplier_name": "襄阳电池片厂",
+        "city_name": "襄阳",
+        "province_name": null,
+        "country_code": "CN",
+        "unit_price": 1045.0,
+        "capacity": 427.0,
+        "qualified_rate": 0.9803,
+        "credit_value": 0.9649,
+        "min_order_days": 1,
+        "max_order_days": 7,
+        "deposit_pct": 1.0
+      },
+      {
+        "supplier_name": "越安电池片厂",
+        "city_name": "越安",
+        "province_name": null,
+        "country_code": "VN",
+        "unit_price": 1251.0,
+        "capacity": 328.0,
+        "qualified_rate": 0.9303,
+        "credit_value": 0.8311,
+        "min_order_days": 1,
+        "max_order_days": 7,
+        "deposit_pct": 1.0
+      },
+      {
+        "supplier_name": "槟城电池片厂",
+        "city_name": "槟城",
+        "province_name": null,
+        "country_code": "MY",
+        "unit_price": 1312.0,
+        "capacity": 298.0,
+        "qualified_rate": 0.9485,
+        "credit_value": 0.8953,
+        "min_order_days": 1,
+        "max_order_days": 7,
+        "deposit_pct": 1.0
+      },
+      {
+        "supplier_name": "博格豪森电池片厂",
+        "city_name": "博格豪森",
+        "province_name": null,
+        "country_code": "DE",
+        "unit_price": 1402.0,
+        "capacity": 289.0,
+        "qualified_rate": 0.9753,
+        "credit_value": 0.99,
+        "min_order_days": 1,
+        "max_order_days": 8,
+        "deposit_pct": 1.0
+      }
+    ],
+    "YL2": [
+      {
+        "supplier_name": "重庆玻璃厂",
+        "city_name": "重庆",
+        "province_name": null,
+        "country_code": "CN",
+        "unit_price": 552.0,
+        "capacity": 124.0,
+        "qualified_rate": 0.9606,
+        "credit_value": 0.9055,
+        "min_order_days": 1,
+        "max_order_days": 8,
+        "deposit_pct": 1.0
+      },
+      {
+        "supplier_name": "北海玻璃厂",
+        "city_name": "北海",
+        "province_name": null,
+        "country_code": "CN",
+        "unit_price": 555.0,
+        "capacity": 111.0,
+        "qualified_rate": 0.9624,
+        "credit_value": 0.9098,
+        "min_order_days": 2,
+        "max_order_days": 8,
+        "deposit_pct": 1.0
+      },
+      {
+        "supplier_name": "济南玻璃厂",
+        "city_name": "济南",
+        "province_name": null,
+        "country_code": "CN",
+        "unit_price": 556.0,
+        "capacity": 105.0,
+        "qualified_rate": 0.9629,
+        "credit_value": 0.9113,
+        "min_order_days": 2,
+        "max_order_days": 8,
+        "deposit_pct": 1.0
+      },
+      {
+        "supplier_name": "淄博玻璃厂",
+        "city_name": "淄博",
+        "province_name": null,
+        "country_code": "CN",
+        "unit_price": 562.0,
+        "capacity": 116.0,
+        "qualified_rate": 0.9665,
+        "credit_value": 0.92,
+        "min_order_days": 1,
+        "max_order_days": 8,
+        "deposit_pct": 1.0
+      },
+      {
+        "supplier_name": "株洲玻璃厂",
+        "city_name": "株洲",
+        "province_name": null,
+        "country_code": "CN",
+        "unit_price": 567.0,
+        "capacity": 114.0,
+        "qualified_rate": 0.9694,
+        "credit_value": 0.9272,
+        "min_order_days": 1,
+        "max_order_days": 8,
+        "deposit_pct": 1.0
+      },
+      {
+        "supplier_name": "槟城玻璃厂",
+        "city_name": "槟城",
+        "province_name": null,
+        "country_code": "MY",
+        "unit_price": 667.0,
+        "capacity": 98.0,
+        "qualified_rate": 0.9588,
+        "credit_value": 0.9218,
+        "min_order_days": 2,
+        "max_order_days": 7,
+        "deposit_pct": 1.0
+      },
+      {
+        "supplier_name": "桑格布斯玻璃厂",
+        "city_name": "桑格布斯",
+        "province_name": null,
+        "country_code": "FR",
+        "unit_price": 1080.0,
+        "capacity": 110.0,
+        "qualified_rate": 0.9676,
+        "credit_value": 0.925,
+        "min_order_days": 1,
+        "max_order_days": 8,
+        "deposit_pct": 1.0
+      },
+      {
+        "supplier_name": "莫尔玻璃厂",
+        "city_name": "莫尔",
+        "province_name": null,
+        "country_code": "BE",
+        "unit_price": 1117.0,
+        "capacity": 125.0,
+        "qualified_rate": 0.9849,
+        "credit_value": 0.9551,
+        "min_order_days": 2,
+        "max_order_days": 7,
+        "deposit_pct": 1.0
+      }
+    ],
+    "YL3": [
+      {
+        "supplier_name": "白银铝合金厂",
+        "city_name": "白银",
+        "province_name": null,
+        "country_code": "CN",
+        "unit_price": 4212.0,
+        "capacity": 43.0,
+        "qualified_rate": 0.9312,
+        "credit_value": 0.8527,
+        "min_order_days": 1,
+        "max_order_days": 8,
+        "deposit_pct": 1.0
+      },
+      {
+        "supplier_name": "秦皇岛铝合金厂",
+        "city_name": "秦皇岛",
+        "province_name": null,
+        "country_code": "CN",
+        "unit_price": 4271.0,
+        "capacity": 54.0,
+        "qualified_rate": 0.9371,
+        "credit_value": 0.8647,
+        "min_order_days": 2,
+        "max_order_days": 8,
+        "deposit_pct": 1.0
+      },
+      {
+        "supplier_name": "镇江铝合金厂",
+        "city_name": "镇江",
+        "province_name": null,
+        "country_code": "CN",
+        "unit_price": 4376.0,
+        "capacity": 43.0,
+        "qualified_rate": 0.9476,
+        "credit_value": 0.886,
+        "min_order_days": 2,
+        "max_order_days": 8,
+        "deposit_pct": 1.0
+      },
+      {
+        "supplier_name": "成都铝合金厂",
+        "city_name": "成都",
+        "province_name": null,
+        "country_code": "CN",
+        "unit_price": 4694.0,
+        "capacity": 49.0,
+        "qualified_rate": 0.9794,
+        "credit_value": 0.9505,
+        "min_order_days": 2,
+        "max_order_days": 7,
+        "deposit_pct": 1.0
+      },
+      {
+        "supplier_name": "晋中铝合金厂",
+        "city_name": "晋中",
+        "province_name": null,
+        "country_code": "CN",
+        "unit_price": 4824.0,
+        "capacity": 47.0,
+        "qualified_rate": 0.9924,
+        "credit_value": 0.9769,
+        "min_order_days": 2,
+        "max_order_days": 8,
+        "deposit_pct": 1.0
+      },
+      {
+        "supplier_name": "志灵铝合金厂",
+        "city_name": "志灵",
+        "province_name": null,
+        "country_code": "VN",
+        "unit_price": 5255.0,
+        "capacity": 50.0,
+        "qualified_rate": 0.9366,
+        "credit_value": 0.8828,
+        "min_order_days": 1,
+        "max_order_days": 7,
+        "deposit_pct": 1.0
+      },
+      {
+        "supplier_name": "罗勇铝合金厂",
+        "city_name": "罗勇",
+        "province_name": null,
+        "country_code": "TH",
+        "unit_price": 5385.0,
+        "capacity": 50.0,
+        "qualified_rate": 0.9505,
+        "credit_value": 0.9097,
+        "min_order_days": 1,
+        "max_order_days": 7,
+        "deposit_pct": 1.0
+      },
+      {
+        "supplier_name": "雷宁根铝合金厂",
+        "city_name": "雷宁根",
+        "province_name": null,
+        "country_code": "DE",
+        "unit_price": 6638.0,
+        "capacity": 36.0,
+        "qualified_rate": 0.9806,
+        "credit_value": 0.9833,
+        "min_order_days": 2,
+        "max_order_days": 7,
+        "deposit_pct": 1.0
+      }
+    ]
+  },
+  "bom": {
+    "CP1": {
+      "YL1": 0.2,
+      "YL2": 0.064,
+      "YL3": 0.004
+    },
+    "CP2": {
+      "YL1": 0.24,
+      "YL2": 0.076,
+      "YL3": 0.005
+    },
+    "CP3": {
+      "YL1": 0.3,
+      "YL2": 0.098,
+      "YL3": 0.006
+    }
+  },
+  "unit_material_cost": {
+    "CP1": {
+      "total": 246.38,
+      "detail": {
+        "YL1": 194.2,
+        "YL2": 35.33,
+        "YL3": 16.85
+      }
+    },
+    "CP2": {
+      "total": 296.05,
+      "detail": {
+        "YL1": 233.04,
+        "YL2": 41.95,
+        "YL3": 21.06
+      }
+    },
+    "CP3": {
+      "total": 370.67,
+      "detail": {
+        "YL1": 291.3,
+        "YL2": 54.1,
+        "YL3": 25.27
+      }
+    }
+  },
+  "price_forecast": {
+    "YL1": [
+      {
+        "month": "2026/01",
+        "float_pct": 1.0476,
+        "guess": 0.0476
+      },
+      {
+        "month": "2026/02",
+        "float_pct": 1.1321,
+        "guess": 0.0807
+      },
+      {
+        "month": "2026/03",
+        "float_pct": 1.0359,
+        "guess": -0.085
+      },
+      {
+        "month": "2026/04",
+        "float_pct": 1.0207,
+        "guess": -0.0147
+      },
+      {
+        "month": "2026/05",
+        "float_pct": 0.9422,
+        "guess": -0.0769
+      },
+      {
+        "month": "2026/06",
+        "float_pct": 0.9952,
+        "guess": 0.0563
+      },
+      {
+        "month": "2026/07",
+        "float_pct": 1.0496,
+        "guess": 0.0547
+      },
+      {
+        "month": "2026/08",
+        "float_pct": 1.1386,
+        "guess": 0.0848
+      },
+      {
+        "month": "2026/09",
+        "float_pct": 1.1313,
+        "guess": -0.0064
+      },
+      {
+        "month": "2026/10",
+        "float_pct": 1.0761,
+        "guess": -0.0488
+      },
+      {
+        "month": "2026/11",
+        "float_pct": 1.1076,
+        "guess": 0.0293
+      },
+      {
+        "month": "2026/12",
+        "float_pct": 1.2051,
+        "guess": 0.088
+      }
+    ],
+    "YL2": [
+      {
+        "month": "2026/01",
+        "float_pct": 0.9275,
+        "guess": -0.0725
+      },
+      {
+        "month": "2026/02",
+        "float_pct": 0.8697,
+        "guess": -0.0623
+      },
+      {
+        "month": "2026/03",
+        "float_pct": 0.8991,
+        "guess": 0.0338
+      },
+      {
+        "month": "2026/04",
+        "float_pct": 0.9723,
+        "guess": 0.0814
+      },
+      {
+        "month": "2026/05",
+        "float_pct": 0.9168,
+        "guess": -0.0571
+      },
+      {
+        "month": "2026/06",
+        "float_pct": 0.8631,
+        "guess": -0.0586
+      },
+      {
+        "month": "2026/07",
+        "float_pct": 0.8522,
+        "guess": -0.0126
+      },
+      {
+        "month": "2026/08",
+        "float_pct": 0.9305,
+        "guess": 0.0919
+      },
+      {
+        "month": "2026/09",
+        "float_pct": 0.9248,
+        "guess": -0.0061
+      },
+      {
+        "month": "2026/10",
+        "float_pct": 0.9556,
+        "guess": 0.0333
+      },
+      {
+        "month": "2026/11",
+        "float_pct": 0.992,
+        "guess": 0.0381
+      },
+      {
+        "month": "2026/12",
+        "float_pct": 0.9977,
+        "guess": 0.0057
+      }
+    ],
+    "YL3": [
+      {
+        "month": "2026/01",
+        "float_pct": 0.9944,
+        "guess": -0.0056
+      },
+      {
+        "month": "2026/02",
+        "float_pct": 0.9413,
+        "guess": -0.0534
+      },
+      {
+        "month": "2026/03",
+        "float_pct": 0.8698,
+        "guess": -0.076
+      },
+      {
+        "month": "2026/04",
+        "float_pct": 0.8273,
+        "guess": -0.0489
+      },
+      {
+        "month": "2026/05",
+        "float_pct": 0.8644,
+        "guess": 0.0449
+      },
+      {
+        "month": "2026/06",
+        "float_pct": 0.8976,
+        "guess": 0.0384
+      },
+      {
+        "month": "2026/07",
+        "float_pct": 0.963,
+        "guess": 0.0729
+      },
+      {
+        "month": "2026/08",
+        "float_pct": 0.8714,
+        "guess": -0.0951
+      },
+      {
+        "month": "2026/09",
+        "float_pct": 0.949,
+        "guess": 0.0891
+      },
+      {
+        "month": "2026/10",
+        "float_pct": 0.9611,
+        "guess": 0.0127
+      },
+      {
+        "month": "2026/11",
+        "float_pct": 0.9636,
+        "guess": 0.0026
+      },
+      {
+        "month": "2026/12",
+        "float_pct": 1.0258,
+        "guess": 0.0645
+      }
+    ]
+  },
+  "carriers": {
+    "R": [
+      {
+        "name": "中集铁运",
+        "efficiency": 380.0,
+        "unit_price": 1.58,
+        "lowest_charge": 28000.0
+      },
+      {
+        "name": "东方铁运",
+        "efficiency": 450.0,
+        "unit_price": 2.06,
+        "lowest_charge": 15000.0
+      },
+      {
+        "name": "中南铁运",
+        "efficiency": 420.0,
+        "unit_price": 1.86,
+        "lowest_charge": 10000.0
+      }
+    ],
+    "P": [
+      {
+        "name": "加时快运",
+        "efficiency": 580.0,
+        "unit_price": 4.68,
+        "lowest_charge": 6200.0
+      },
+      {
+        "name": "迅捷快运",
+        "efficiency": 800.0,
+        "unit_price": 5.28,
+        "lowest_charge": 4200.0
+      },
+      {
+        "name": "安能快运",
+        "efficiency": 650.0,
+        "unit_price": 4.96,
+        "lowest_charge": 1200.0
+      }
+    ],
+    "O": [
+      {
+        "name": "远洋海运",
+        "efficiency": 280.0,
+        "unit_price": 0.47,
+        "lowest_charge": 50000.0
+      },
+      {
+        "name": "速达海运",
+        "efficiency": 320.0,
+        "unit_price": 0.65,
+        "lowest_charge": 20000.0
+      },
+      {
+        "name": "西太海运",
+        "efficiency": 300.0,
+        "unit_price": 0.58,
+        "lowest_charge": 15000.0
+      }
+    ]
+  },
+  "orders": [],
+  "order_count": 0,
+  "events": [],
+  "customers": [
+    {
+      "party_code": "ATPV",
+      "party_name": "奥地利光伏",
+      "bid_price": 60.0,
+      "bid_credit": 10.0,
+      "approx_qty": 10000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "AUPV",
+      "party_name": "澳大利亚光伏",
+      "bid_price": 45.0,
+      "bid_credit": 25.0,
+      "approx_qty": 7000.0,
+      "is_domestic_friendly": false
+    },
+    {
+      "party_code": "BEPV",
+      "party_name": "比利时光伏",
+      "bid_price": 45.0,
+      "bid_credit": 25.0,
+      "approx_qty": 10000.0,
+      "is_domestic_friendly": false
+    },
+    {
+      "party_code": "BRPV",
+      "party_name": "巴西光伏",
+      "bid_price": 50.0,
+      "bid_credit": 20.0,
+      "approx_qty": 2000.0,
+      "is_domestic_friendly": false
+    },
+    {
+      "party_code": "CAFT",
+      "party_name": "中驰汽车",
+      "bid_price": 55.0,
+      "bid_credit": 10.0,
+      "approx_qty": 5000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "CAPV",
+      "party_name": "加拿大光伏",
+      "bid_price": 30.0,
+      "bid_credit": 30.0,
+      "approx_qty": 5000.0,
+      "is_domestic_friendly": false
+    },
+    {
+      "party_code": "CHPV",
+      "party_name": "瑞士光伏",
+      "bid_price": 35.0,
+      "bid_credit": 25.0,
+      "approx_qty": 9000.0,
+      "is_domestic_friendly": false
+    },
+    {
+      "party_code": "CJSJ",
+      "party_name": "长江光伏",
+      "bid_price": 60.0,
+      "bid_credit": 15.0,
+      "approx_qty": 2000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "DDRC",
+      "party_name": "领航汽车",
+      "bid_price": 45.0,
+      "bid_credit": 15.0,
+      "approx_qty": 6000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "DEPV",
+      "party_name": "德国光伏",
+      "bid_price": 35.0,
+      "bid_credit": 30.0,
+      "approx_qty": 3000.0,
+      "is_domestic_friendly": false
+    },
+    {
+      "party_code": "DFQC",
+      "party_name": "御驰汽车",
+      "bid_price": 60.0,
+      "bid_credit": 15.0,
+      "approx_qty": 2000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "DFRS",
+      "party_name": "玖安光伏",
+      "bid_price": 65.0,
+      "bid_credit": 5.0,
+      "approx_qty": 13000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "EEPV",
+      "party_name": "爱沙尼亚光伏",
+      "bid_price": 35.0,
+      "bid_credit": 25.0,
+      "approx_qty": 5000.0,
+      "is_domestic_friendly": false
+    },
+    {
+      "party_code": "ESPV",
+      "party_name": "西班牙光伏",
+      "bid_price": 50.0,
+      "bid_credit": 15.0,
+      "approx_qty": 3000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "FRPV",
+      "party_name": "法国光伏",
+      "bid_price": 35.0,
+      "bid_credit": 25.0,
+      "approx_qty": 8000.0,
+      "is_domestic_friendly": false
+    },
+    {
+      "party_code": "GBPV",
+      "party_name": "英国光伏",
+      "bid_price": 40.0,
+      "bid_credit": 20.0,
+      "approx_qty": 3000.0,
+      "is_domestic_friendly": false
+    },
+    {
+      "party_code": "GDJT",
+      "party_name": "超亚光伏",
+      "bid_price": 65.0,
+      "bid_credit": 10.0,
+      "approx_qty": 6000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "GNFF",
+      "party_name": "东方光伏",
+      "bid_price": 55.0,
+      "bid_credit": 15.0,
+      "approx_qty": 8000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "GNTZ",
+      "party_name": "开源光伏",
+      "bid_price": 55.0,
+      "bid_credit": 15.0,
+      "approx_qty": 9000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "GRPV",
+      "party_name": "希腊光伏",
+      "bid_price": 25.0,
+      "bid_credit": 30.0,
+      "approx_qty": 2000.0,
+      "is_domestic_friendly": false
+    },
+    {
+      "party_code": "GSJS",
+      "party_name": "甘肃光伏",
+      "bid_price": 75.0,
+      "bid_credit": 5.0,
+      "approx_qty": 4000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "HEJT",
+      "party_name": "鸿兴科技",
+      "bid_price": 60.0,
+      "bid_credit": 10.0,
+      "approx_qty": 13000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "HKPV",
+      "party_name": "中国香港光伏",
+      "bid_price": 45.0,
+      "bid_credit": 15.0,
+      "approx_qty": 3000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "HNJS",
+      "party_name": "河南光伏",
+      "bid_price": 50.0,
+      "bid_credit": 10.0,
+      "approx_qty": 8000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "HRPV",
+      "party_name": "克罗地亚光伏",
+      "bid_price": 50.0,
+      "bid_credit": 20.0,
+      "approx_qty": 4000.0,
+      "is_domestic_friendly": false
+    },
+    {
+      "party_code": "HUPV",
+      "party_name": "匈牙利光伏",
+      "bid_price": 45.0,
+      "bid_credit": 25.0,
+      "approx_qty": 12000.0,
+      "is_domestic_friendly": false
+    },
+    {
+      "party_code": "ILPV",
+      "party_name": "以色列光伏",
+      "bid_price": 40.0,
+      "bid_credit": 30.0,
+      "approx_qty": 7000.0,
+      "is_domestic_friendly": false
+    },
+    {
+      "party_code": "INPV",
+      "party_name": "印度光伏",
+      "bid_price": 45.0,
+      "bid_credit": 20.0,
+      "approx_qty": 7000.0,
+      "is_domestic_friendly": false
+    },
+    {
+      "party_code": "ITPV",
+      "party_name": "意大利光伏",
+      "bid_price": 45.0,
+      "bid_credit": 25.0,
+      "approx_qty": 6000.0,
+      "is_domestic_friendly": false
+    },
+    {
+      "party_code": "JKGF",
+      "party_name": "江苏光伏",
+      "bid_price": 50.0,
+      "bid_credit": 15.0,
+      "approx_qty": 13000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "KEPV",
+      "party_name": "肯尼亚光伏",
+      "bid_price": 35.0,
+      "bid_credit": 30.0,
+      "approx_qty": 6000.0,
+      "is_domestic_friendly": false
+    },
+    {
+      "party_code": "KGPV",
+      "party_name": "吉尔吉斯斯坦光伏",
+      "bid_price": 55.0,
+      "bid_credit": 15.0,
+      "approx_qty": 2000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "KZPV",
+      "party_name": "哈萨克斯坦光伏",
+      "bid_price": 25.0,
+      "bid_credit": 30.0,
+      "approx_qty": 8000.0,
+      "is_domestic_friendly": false
+    },
+    {
+      "party_code": "LAPV",
+      "party_name": "老挝光伏",
+      "bid_price": 50.0,
+      "bid_credit": 25.0,
+      "approx_qty": 2000.0,
+      "is_domestic_friendly": false
+    },
+    {
+      "party_code": "LKPV",
+      "party_name": "斯里兰卡光伏",
+      "bid_price": 50.0,
+      "bid_credit": 25.0,
+      "approx_qty": 11000.0,
+      "is_domestic_friendly": false
+    },
+    {
+      "party_code": "LYNY",
+      "party_name": "京锦光伏",
+      "bid_price": 55.0,
+      "bid_credit": 10.0,
+      "approx_qty": 7000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "MOPV",
+      "party_name": "中国澳门光伏",
+      "bid_price": 45.0,
+      "bid_credit": 15.0,
+      "approx_qty": 3000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "MXPV",
+      "party_name": "墨西哥光伏",
+      "bid_price": 35.0,
+      "bid_credit": 25.0,
+      "approx_qty": 6000.0,
+      "is_domestic_friendly": false
+    },
+    {
+      "party_code": "MYPV",
+      "party_name": "马来西亚光伏",
+      "bid_price": 45.0,
+      "bid_credit": 25.0,
+      "approx_qty": 6000.0,
+      "is_domestic_friendly": false
+    },
+    {
+      "party_code": "NGPV",
+      "party_name": "尼日利亚光伏",
+      "bid_price": 50.0,
+      "bid_credit": 20.0,
+      "approx_qty": 2000.0,
+      "is_domestic_friendly": false
+    },
+    {
+      "party_code": "NLPV",
+      "party_name": "荷兰光伏",
+      "bid_price": 40.0,
+      "bid_credit": 20.0,
+      "approx_qty": 14000.0,
+      "is_domestic_friendly": false
+    },
+    {
+      "party_code": "PHPV",
+      "party_name": "菲律宾光伏",
+      "bid_price": 45.0,
+      "bid_credit": 20.0,
+      "approx_qty": 11000.0,
+      "is_domestic_friendly": false
+    },
+    {
+      "party_code": "PLPV",
+      "party_name": "波兰光伏",
+      "bid_price": 40.0,
+      "bid_credit": 20.0,
+      "approx_qty": 9000.0,
+      "is_domestic_friendly": false
+    },
+    {
+      "party_code": "PTPV",
+      "party_name": "葡萄牙光伏",
+      "bid_price": 45.0,
+      "bid_credit": 25.0,
+      "approx_qty": 10000.0,
+      "is_domestic_friendly": false
+    },
+    {
+      "party_code": "QAPV",
+      "party_name": "卡塔尔光伏",
+      "bid_price": 50.0,
+      "bid_credit": 15.0,
+      "approx_qty": 6000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "QHYG",
+      "party_name": "阳光科技",
+      "bid_price": 60.0,
+      "bid_credit": 5.0,
+      "approx_qty": 4000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "SAPV",
+      "party_name": "沙特阿拉伯光伏",
+      "bid_price": 35.0,
+      "bid_credit": 30.0,
+      "approx_qty": 5000.0,
+      "is_domestic_friendly": false
+    },
+    {
+      "party_code": "SDSL",
+      "party_name": "创世科技",
+      "bid_price": 60.0,
+      "bid_credit": 15.0,
+      "approx_qty": 9000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "SEPV",
+      "party_name": "瑞典光伏",
+      "bid_price": 20.0,
+      "bid_credit": 30.0,
+      "approx_qty": 2000.0,
+      "is_domestic_friendly": false
+    },
+    {
+      "party_code": "SFXY",
+      "party_name": "兴业光伏",
+      "bid_price": 60.0,
+      "bid_credit": 5.0,
+      "approx_qty": 9000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "SIPV",
+      "party_name": "斯洛文尼亚光伏",
+      "bid_price": 60.0,
+      "bid_credit": 20.0,
+      "approx_qty": 8000.0,
+      "is_domestic_friendly": false
+    },
+    {
+      "party_code": "SQJT",
+      "party_name": "星跃汽车",
+      "bid_price": 50.0,
+      "bid_credit": 10.0,
+      "approx_qty": 6000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "SXGF",
+      "party_name": "华南科技",
+      "bid_price": 60.0,
+      "bid_credit": 10.0,
+      "approx_qty": 2000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "TBDG",
+      "party_name": "西北光伏",
+      "bid_price": 55.0,
+      "bid_credit": 10.0,
+      "approx_qty": 19000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "THPV",
+      "party_name": "泰国光伏",
+      "bid_price": 55.0,
+      "bid_credit": 10.0,
+      "approx_qty": 8000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "TPKJ",
+      "party_name": "祥瑞科技",
+      "bid_price": 70.0,
+      "bid_credit": 5.0,
+      "approx_qty": 3000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "TRPV",
+      "party_name": "土耳其光伏",
+      "bid_price": 35.0,
+      "bid_credit": 30.0,
+      "approx_qty": 8000.0,
+      "is_domestic_friendly": false
+    },
+    {
+      "party_code": "TWPV",
+      "party_name": "中国台湾光伏",
+      "bid_price": 55.0,
+      "bid_credit": 20.0,
+      "approx_qty": 9000.0,
+      "is_domestic_friendly": false
+    },
+    {
+      "party_code": "TZPV",
+      "party_name": "坦桑尼亚光伏",
+      "bid_price": 40.0,
+      "bid_credit": 30.0,
+      "approx_qty": 5000.0,
+      "is_domestic_friendly": false
+    },
+    {
+      "party_code": "UGPV",
+      "party_name": "乌干达光伏",
+      "bid_price": 60.0,
+      "bid_credit": 10.0,
+      "approx_qty": 5000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "USPV",
+      "party_name": "美国光伏",
+      "bid_price": 45.0,
+      "bid_credit": 25.0,
+      "approx_qty": 5000.0,
+      "is_domestic_friendly": false
+    },
+    {
+      "party_code": "UZPV",
+      "party_name": "乌兹别克斯坦光伏",
+      "bid_price": 45.0,
+      "bid_credit": 15.0,
+      "approx_qty": 6000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "XCKJ",
+      "party_name": "信科光伏",
+      "bid_price": 50.0,
+      "bid_credit": 15.0,
+      "approx_qty": 10000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "YJN",
+      "party_name": "万家科技",
+      "bid_price": 70.0,
+      "bid_credit": 5.0,
+      "approx_qty": 3000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "ZHGY",
+      "party_name": "江海光伏",
+      "bid_price": 55.0,
+      "bid_credit": 15.0,
+      "approx_qty": 9000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "ZJGJ",
+      "party_name": "领先光伏",
+      "bid_price": 60.0,
+      "bid_credit": 5.0,
+      "approx_qty": 5000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "ZJZT",
+      "party_name": "浙江光伏",
+      "bid_price": 60.0,
+      "bid_credit": 10.0,
+      "approx_qty": 7000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "ZLMS",
+      "party_name": "中原光伏",
+      "bid_price": 45.0,
+      "bid_credit": 10.0,
+      "approx_qty": 10000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "ZTGK",
+      "party_name": "腾飞汽车",
+      "bid_price": 55.0,
+      "bid_credit": 5.0,
+      "approx_qty": 3000.0,
+      "is_domestic_friendly": true
+    },
+    {
+      "party_code": "ZZYT",
+      "party_name": "恒驰汽车",
+      "bid_price": 50.0,
+      "bid_credit": 15.0,
+      "approx_qty": 2000.0,
+      "is_domestic_friendly": true
+    }
+  ],
+  "domestic_customer_cities": {
+    "哈尔滨": "中国-黑龙江",
+    "襄阳": "中国-湖北",
+    "嘉兴": "中国-浙江",
+    "广州": "中国-广东",
+    "宁波": "中国-浙江",
+    "鹤壁": "中国-河南",
+    "丽水": "中国-浙江",
+    "东方": "中国-海南",
+    "楚雄州": "中国-云南",
+    "张掖": "中国-甘肃",
+    "乌海": "中国-内蒙古",
+    "南京": "中国-江苏",
+    "上饶": "中国-江西",
+    "白银": "中国-甘肃",
+    "海东": "中国-青海",
+    "沈阳": "中国-辽宁",
+    "合肥": "中国-安徽",
+    "郑州": "中国-河南",
+    "重庆": "中国-重庆",
+    "大埔区": "中国-香港",
+    "福州": "中国-福建",
+    "贺州": "中国-广西",
+    "兰州": "中国-甘肃",
+    "晋中": "中国-山西",
+    "上海": "中国-上海",
+    "贵港": "中国-广西",
+    "中卫": "中国-宁夏",
+    "呼和浩特": "中国-内蒙古",
+    "宣城": "中国-安徽",
+    "马鞍山": "中国-安徽",
+    "澳门": "中国-澳门",
+    "北京": "中国-北京",
+    "岳阳": "中国-湖南",
+    "咸阳": "中国-陕西",
+    "十堰": "中国-湖北",
+    "惠州": "中国-广东",
+    "曲靖": "中国-云南",
+    "南通": "中国-江苏",
+    "百色": "中国-广西",
+    "甘孜州": "中国-四川",
+    "昭通": "中国-云南",
+    "酒泉": "中国-甘肃",
+    "吴忠": "中国-宁夏",
+    "杭州": "中国-浙江",
+    "高雄": "中国-台湾",
+    "嘉义县": "中国-台湾",
+    "屏东县": "中国-台湾",
+    "云林县": "中国-台湾",
+    "济宁": "中国-山东",
+    "德州": "中国-山东",
+    "枣庄": "中国-山东",
+    "湛江": "中国-广东",
+    "黔南州": "中国-贵州",
+    "苏州": "中国-江苏",
+    "长春": "中国-吉林",
+    "海西州": "中国-青海",
+    "伊犁州": "中国-新疆",
+    "赤峰": "中国-内蒙古",
+    "泰州": "中国-江苏",
+    "天津": "中国-天津"
+  },
+  "game_phase": "开局期（需立即建厂投标）",
+  "tender_recommendations": [],
+  "run_dir": "D:\\GolandProjects\\CDP\\runs\\20260627_095353"
+}
